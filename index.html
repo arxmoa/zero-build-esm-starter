@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#faf7f2">
+  <title>Zero-Build ESM Starter</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/layout.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hud">
+      <div class="hud-title-wrap">
+        <span class="eyebrow">ZERO-BUILD // ESM STARTER</span>
+        <h1 class="app-title">ESM Starter</h1>
+      </div>
+      <div class="hud-actions">
+        <button id="theme-btn" class="btn" type="button">다크 전환</button>
+        <button id="reset-btn" class="btn btn-primary" type="button">새 시드</button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section class="panel" aria-label="상태 요약">
+        <div class="stat-row">
+          <div class="stat-card">
+            <span class="stat-label">SEED</span>
+            <strong id="hud-seed" class="stat-value">------</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">SCORE</span>
+            <strong id="hud-score" class="stat-value">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">MOVES</span>
+            <strong id="hud-moves" class="stat-value">0</strong>
+          </div>
+        </div>
+        <div class="action-bar">
+          <button id="demo-clear-btn" class="btn btn-accent" type="button">첫 조합 제거 테스트</button>
+          <span id="status-text" class="status-text">준비 완료</span>
+        </div>
+      </section>
+
+      <section class="panel" aria-label="보드 미리보기">
+        <div id="board-grid" class="board-grid" role="grid" aria-label="숫자 보드"></div>
+      </section>
+    </main>
+
+    <div id="app-toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
